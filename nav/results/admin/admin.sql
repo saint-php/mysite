@@ -1,0 +1,20 @@
+CREATE TABLE admin_user (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  reg_no VARCHAR(50) NOT NULL,
+  subject1 VARCHAR(50),
+  grade1 VARCHAR(5),
+  subject2 VARCHAR(50),
+  grade2 VARCHAR(5),
+  subject3 VARCHAR(50),
+  grade3 VARCHAR(5),
+  subject4 VARCHAR(50),
+  grade4 VARCHAR(5),
+  subject5 VARCHAR(50),
+  grade5 VARCHAR(5),
+  subject6 VARCHAR(50),
+  grade6 VARCHAR(5),
+  subject7 VARCHAR(50),
+  grade7 VARCHAR(5),
+  fname VARCHAR(100),
+  examination_type VARCHAR(50)
+);

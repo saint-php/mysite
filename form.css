@@ -1,0 +1,228 @@
+/* ------------------------------
+   GLOBAL PAGE STYLE
+--------------------------------*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* Page container */
+.body {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+    color:#fff;
+}
+
+/* ------------------------------
+   HEADER / NAVBAR
+--------------------------------*/
+.glass-header {
+    width: 90%;
+    padding: 15px 25px;
+    display: flex;
+   
+    align-items: center;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    backdrop-filter: blur(10px);
+    background: #2686e6;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    z-index: 999;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.nav-links a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #e2e2e2;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #fff;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 30px;
+    height: 4px;
+    background: white;
+    display: block;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/* RESPONSIVE NAV */
+@media screen and (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 65px;
+        right: -100%;
+        background: rgba(0, 0, 0, 0.7);
+        backdrop-filter: blur(10px);
+        width: 200px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        transition: 0.3s ease;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
+
+/* ------------------------------
+   FORM CONTAINER
+--------------------------------*/
+.first_div {
+    width: 100%;
+    max-width: 550px;
+    margin-top: 120px;
+    background: #2686e6;
+    padding: 35px 35px 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* ------------------------------
+   INPUTS & LABELS
+--------------------------------*/
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="datetime-local"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+input:focus,
+select:focus {
+    transform: scale(1.02);
+    background: white;
+    box-shadow: 0 0 8px rgba(38, 134, 230, 0.7);
+}
+
+label, h5 {
+    font-weight: 600;
+    color: #f1f1f1;
+}
+
+/* ------------------------------
+   PASSWORD FIELD WITH ICON
+--------------------------------*/
+.password-container {
+    position: relative;
+}
+
+.password-container input {
+    width: 100%;
+}
+
+.password-container i {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #555;
+}
+
+/* ------------------------------
+   FILE INPUTS
+--------------------------------*/
+input[type="file"] {
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 10px;
+}
+
+/* ------------------------------
+   RADIO BUTTONS
+--------------------------------*/
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+button,
+input[type="reset"] {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+button:disabled {
+    background: rgba(255, 255, 255, 0.4);
+    color:white;
+    cursor: not-allowed;
+}
+
+button {
+    background: white;
+    color:  rgba(38, 134, 230, 0.7);
+    width: 100%;
+}
+
+button:hover {
+    background: #176ac2;
+    color: white;
+}
+
+input[type="reset"] {
+    background: #999;
+    color: white;
+}
+
+input[type="reset"]:hover {
+    background: #777;
+}
+
+/* ------------------------------
+   CLOCK WIDGET
+--------------------------------*/
+.clock-time {
+    text-decoration: none;
+    display: block;
+    margin: auto;
+    text-align: center;
+    color: white;
+}

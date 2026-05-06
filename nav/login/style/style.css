@@ -1,0 +1,8 @@
+body { font-family: Arial, Helvetica, sans-serif; background:#f4f4f4; }
+.container { max-width:420px; margin:50px auto; background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 6px rgba(0,0,0,0.1); }
+h1 { margin-top:0; }
+label { display:block; margin-top:10px; font-weight:600; }
+input[type=email], input[type=password], input[type=text] { width:100%; padding:8px; margin-top:6px; box-sizing:border-box; }
+button { margin-top:12px; padding:10px 14px; border:none; border-radius:6px; cursor:pointer; }
+.alert { background:#ffefef; color:#900; padding:8px; border-radius:6px; margin-bottom:10px; }
+a { color:#06c; }

@@ -1,0 +1,10 @@
+
+body{
+    background-color: beige;
+}
+.box{
+    width:500px;
+    height: 300px;
+    border-radius: 10px;
+    background-color: white;
+}

@@ -1,0 +1,11 @@
+-- Create database and users table
+CREATE DATABASE IF NOT EXISTS registration_form CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE registration_form;
+
+CREATE TABLE IF NOT EXISTS users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  fullname VARCHAR(200) NOT NULL,
+  email VARCHAR(200) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
